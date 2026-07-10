@@ -1,0 +1,6 @@
+{
+  "name": "Quantity Surveying Management System",
+  "description": "A comprehensive quantity surveying management system for construction projects, tracking material costs, labor estimates, and budgets in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
