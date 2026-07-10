@@ -376,7 +376,11 @@ export default function App() {
       project_floors: "Floors",
       project_contract_sum: "Contract Sum (USD)",
       project_create_success: "Project created successfully! Seeding standard BOQ lines...",
-      all_fields_required: "All fields are required."
+      all_fields_required: "All fields are required.",
+      lib_rate_analysis: "Rate Analysis Library",
+      lib_cost_codes: "WBS Cost Code Directory",
+      lib_materials_prices: "Material Price Database",
+      lib_labor_productivity: "Labor & Productivity Norms"
     },
     km: {
       portfolio_title: "ផ្ទាំងវិភាគរួមនៃគម្រោងសាងសង់ទាំងអស់",
@@ -503,7 +507,11 @@ export default function App() {
       project_floors: "ចំនួនជាន់",
       project_contract_sum: "តម្លៃកិច្ចសន្យា (USD)",
       project_create_success: "បានបង្កើតគម្រោងដោយជោគជ័យ! កំពុងបញ្ចូលទិន្នន័យ BOQ ស្តង់ដារ...",
-      all_fields_required: "សូមបំពេញព័ត៌មានឱ្យបានគ្រប់គ្រាន់"
+      all_fields_required: "សូមបំពេញព័ត៌មានឱ្យបានគ្រប់គ្រាន់",
+      lib_rate_analysis: "បណ្ណាល័យវិភាគថ្លៃដើម",
+      lib_cost_codes: "បញ្ជីកូដថ្លៃដើម WBS",
+      lib_materials_prices: "មូលដ្ឋានទិន្នន័យតម្លៃសម្ភារៈ",
+      lib_labor_productivity: "ផលិតភាពការងារ និងបទដ្ឋានការងារ"
     }
   };
 
